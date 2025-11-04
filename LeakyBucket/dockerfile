@@ -1,0 +1,5 @@
+FROM python:3.9.25-slim-trixie
+WORKDIR /app/leakybucket
+COPY . .
+
+CMD ["python","leaky_bucket.py"]
